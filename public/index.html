@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini Social Media</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Mini Social Media</h1>
+    <p>Create profiles, share posts, comment, like and follow friends.</p>
+  </header>
+
+  <main>
+    <section class="panel" id="auth-panel">
+      <h2>Sign in or register</h2>
+      <div class="row">
+        <label>Username</label>
+        <input type="text" id="username" placeholder="jane.doe" />
+      </div>
+      <div class="row" id="displayNameRow">
+        <label>Display Name</label>
+        <input type="text" id="displayName" placeholder="Jane Doe" />
+      </div>
+      <div class="row">
+        <label>Bio</label>
+        <textarea id="bio" placeholder="Tell people about yourself"></textarea>
+      </div>
+      <div class="button-row">
+        <button id="loadProfileBtn">Load Profile</button>
+        <button id="registerBtn">Register</button>
+      </div>
+      <div id="authMessage" class="message"></div>
+    </section>
+
+    <section class="panel hidden" id="profile-panel">
+      <h2>Your Profile</h2>
+      <div class="profile-card">
+        <div><strong id="profileName"></strong> <span id="profileUsername"></span></div>
+        <p id="profileBio"></p>
+        <div class="stats">
+          <div><strong id="profileFollowers">0</strong><span>Followers</span></div>
+          <div><strong id="profileFollowing">0</strong><span>Following</span></div>
+        </div>
+      </div>
+      <div class="button-row">
+        <button id="refreshFeedBtn">Refresh Feed</button>
+      </div>
+    </section>
+
+    <section class="panel hidden" id="create-post-panel">
+      <h2>Create a Post</h2>
+      <textarea id="postContent" placeholder="Share something..." rows="4"></textarea>
+      <button id="publishPostBtn">Post</button>
+      <div id="postMessage" class="message"></div>
+    </section>
+
+    <section class="panel hidden" id="users-panel">
+      <h2>People to follow</h2>
+      <div id="suggestedUsers" class="suggested-list"></div>
+    </section>
+
+    <section class="panel" id="feed-panel">
+      <h2>Feed</h2>
+      <div id="feedList" class="feed-list"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
